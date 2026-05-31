@@ -4,7 +4,7 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "start": "node app.ts",
+    "start": "tsx app.ts",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "keywords": [],
@@ -15,6 +15,7 @@
     "@types/node": "^25.8.0"
   },
   "dependencies": {
+    "tsx": "^4.22.2",
     "dotenv": "^17.4.2"
   }
 }
